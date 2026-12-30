@@ -1,17 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://nidoai.eu/</loc>
-    <lastmod>2026-10-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/"/>
-  </url>
-  <url>
-    <loc>https://nidoai.eu/en/</loc>
-    <lastmod>2026-10-14</lastmod>
-    <xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/"/>
-  </url>
+<url><loc>https://nidoai.eu/facturas-a-excel/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/facturas-a-excel/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/invoices-to-excel/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/invoices-to-excel/"/></url>
+<url><loc>https://nidoai.eu/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/"/></url>
+<url><loc>https://nidoai.eu/ia-sin-internet/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/ia-sin-internet/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/offline-ai/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/offline-ai/"/></url>
+<url><loc>https://nidoai.eu/iphone/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/iphone/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/iphone/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/iphone/"/></url>
+<url><loc>https://nidoai.eu/mac/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/mac/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/mac/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/mac/"/></url>
+<url><loc>https://nidoai.eu/ovum/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/ovum/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/ovum/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/ovum/"/></url>
+<url><loc>https://nidoai.eu/preguntar-a-un-pdf/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/preguntar-a-un-pdf/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/ask-a-pdf/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/ask-a-pdf/"/></url>
+<url><loc>https://nidoai.eu/precio/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/precio/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/pricing/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/pricing/"/></url>
+<url><loc>https://nidoai.eu/privacidad/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/privacidad/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/privacy/"/></url>
+<url><loc>https://nidoai.eu/en/invoices-to-excel/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/facturas-a-excel/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/invoices-to-excel/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/invoices-to-excel/"/></url>
+<url><loc>https://nidoai.eu/en/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/"/></url>
+<url><loc>https://nidoai.eu/en/offline-ai/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/ia-sin-internet/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/offline-ai/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/offline-ai/"/></url>
+<url><loc>https://nidoai.eu/en/iphone/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/iphone/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/iphone/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/iphone/"/></url>
+<url><loc>https://nidoai.eu/en/mac/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/mac/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/mac/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/mac/"/></url>
+<url><loc>https://nidoai.eu/en/ovum/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/ovum/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/ovum/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/ovum/"/></url>
+<url><loc>https://nidoai.eu/en/ask-a-pdf/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/preguntar-a-un-pdf/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/ask-a-pdf/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/ask-a-pdf/"/></url>
+<url><loc>https://nidoai.eu/en/pricing/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/precio/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/pricing/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/pricing/"/></url>
+<url><loc>https://nidoai.eu/en/privacy/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://nidoai.eu/privacidad/"/><xhtml:link rel="alternate" hreflang="en" href="https://nidoai.eu/en/privacy/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://nidoai.eu/en/privacy/"/></url>
 </urlset>
